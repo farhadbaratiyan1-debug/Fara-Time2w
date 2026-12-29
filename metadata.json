@@ -1,0 +1,6 @@
+{
+  "name": "فرا تایم",
+  "description": "فراتر از ثبت زمان؛ مولتی تایمر حرفه‌ای و تحلیل هوشمند عادت‌ها با تقویم شمسی و میلادی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

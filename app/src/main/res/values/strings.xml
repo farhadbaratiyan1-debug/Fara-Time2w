@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">فرا تایم</string>
+    <string name="notif_channel_active_name">تایمرهای فعال</string>
+    <string name="notif_channel_active_desc">نمایش تایمرهای در حال اجرا در نوار اعلان</string>
+    <string name="notif_channel_alerts_name">یادآورها و زمان‌بندی</string>
+    <string name="notif_channel_alerts_desc">هشدارهای یادآور تکراری و شروع یا توقف خودکار تایمرها</string>
+    <string name="share_chooser_title">ذخیره یا اشتراک‌گذاری فایل گزارش</string>
+    <string name="webview_title">فرا تایم</string>
+</resources>
